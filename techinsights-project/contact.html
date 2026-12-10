@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Insights - Contact Us</title>
+  </head>
+  <body>
+
+    <header>
+      <h1>Tech insights</h1>
+      <p>Your Source for technology News and Reviews</p>
+
+      <img src="images/logo.jpg" alt="Tech insights Logo" width="250">
+    </header>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="comparison.html">Product Comparison</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+
+    <main>
+
+      <h2>Contact Us</h2>
+
+      <form action="submit-contact.php" method="post">
+
+        <fieldset>
+          <legend>Collin's Inquiry</legend>
+
+          <label for="fullname">full Name:</label><br>
+          <input type="text"
+                 id="fullname"
+                 name="fullname"
+                 required>
+          <br><br>
+
+          <label for="email">Email Address:</label><br>
+          <input type="email"
+                 id="email"
+                 name="email"
+                 required>
+          <br><br>
+
+          <label for="phone">Phone Number:</label><br>
+          <input type="tel"
+                 id="phone"
+                 name="phone"
+                 placeholder="(906) 123-4567">
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+          <legend>Collin's Inquiry</legend>
+
+          <label for="subject">subject:</label><br>
+          <select id="subject"
+                  name="subject"
+                  required>
+          
+              <option value="">--Select a Subject--</option>
+              <option value="general">
+                General Question
+              </option>
+              <option value="support">
+                Technical Support
+              </option>
+              <option value="review">
+                Product Review Request
+              </option>
+              <option value="partnership">
+                Partnership Opportunity
+              </option>
+
+          </select>
+
+          <br><br>
+
+          <label for="message">Message</label><br>
+
+          <textarea id="message"
+                    name="message"
+                    rows="5"
+                    required>
+            </textarea>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+          <legend>Communication Preferences</legend>
+
+          <input type="checkbox"
+                 id="newsletter"
+                 name="newsletter">
+
+          <label for="newsletter">
+            Please subscribe to our newsletter
+          </label>
+
+          <br><br>
+
+          <input type="checkbox"
+                 id="terms"
+                 name="terms"
+                 required>
+
+          <label for="terms">
+            I agree to the Terms and Conditions
+          </label>
+
+        </fieldset>
+
+        <br>
+        <button type="submit">
+          Send Message
+        </button>
+
+      </form>
+
+    </main>
+
+    <footer>
+      <p>Copyright notice: "© 2024 Tech Insights. All rights reserved.</p>
+
+      <p>
+        <a href="https://www.facebook.com/TechInsightsInc/" target="_blank">Facebook</a>
+        <a href="https://www.instagram.com/techinsightsinc/" target="_blank">instagram</a>
+        <a href="https://www.youtube.com/c/Techinsights" target="_blank">Youtube</a>
+      </p>
+
+      <p>
+        <a href="mailto:info@techinsights.com">info@techinsights
+        </a>
+      </p>
+    </footer>
+
+    </body>
+    </html>
